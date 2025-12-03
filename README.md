@@ -35,5 +35,5 @@ Each run gives different results due to random number logic.
 
 ---
 
-## 📁 Project Structure
+
 
